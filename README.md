@@ -4,25 +4,25 @@ Verschlüsselte Notiz-App für mehrere Rechner mit gemeinsamem NAS-Ordner – oh
 Hier liegen nur die **fertigen, signierten Versionen**. Von hier holen sich installierte Rechner
 auch ihre automatischen Updates.
 
-## Herunterladen
+## Installieren – eine Datei herunterladen und starten
 
-**[→ Neueste Version](../../releases/latest)** – dort die Datei `MyNoteApp-<version>.zip` herunterladen.
-(Die Datei `manifest.json` daneben ist die Signatur für die automatischen Updates und wird nicht gebraucht.)
-
-## Installieren
-
-Gebraucht werden **Google Chrome oder Microsoft Edge** und **Python 3** (unter Windows bietet die
-Installation an, es automatisch einzurichten).
+Gebraucht werden **Google Chrome oder Microsoft Edge** und **Python 3**
+(unter Windows bietet die Installation an, Python automatisch einzurichten). Ein GitHub-Konto ist nicht nötig.
 
 **Windows**
-1. ZIP entpacken (Rechtsklick → *Alle extrahieren…*).
-2. **`install.cmd`** doppelklicken. Warnt Windows: *Weitere Informationen → Trotzdem ausführen*.
+1. **[MyNoteApp-Installieren-Windows.cmd](../../releases/latest/download/MyNoteApp-Installieren-Windows.cmd)** herunterladen
+   (fragt der Browser nach, *Beibehalten* wählen).
+2. Doppelklicken. Warnt Windows: *Weitere Informationen → Trotzdem ausführen*.
 3. Fragen mit Enter bestätigen. Fertig – Symbol **MyNoteApp** auf dem Desktop.
 
 **Linux**
-```bash
-unzip MyNoteApp-*.zip -d MyNoteApp && cd MyNoteApp && sh install.sh
-```
+1. **[MyNoteApp-Installieren-Linux.sh](../../releases/latest/download/MyNoteApp-Installieren-Linux.sh)** herunterladen.
+2. Im Terminal im Download-Ordner: `sh MyNoteApp-Installieren-Linux.sh`
+3. Fertig – Eintrag **MyNoteApp** im Anwendungsmenü.
+
+Die Installationsdatei lädt die neueste Version, **prüft deren Signatur** und installiert ohne Admin-Rechte.
+Erneut ausgeführt, aktualisiert sie eine bestehende Installation.
+Alternativ: unter [Releases](../../releases/latest) die ZIP-Datei laden, entpacken, `install.cmd` bzw. `sh install.sh`.
 
 ## Einrichten
 
