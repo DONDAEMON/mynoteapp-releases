@@ -19,7 +19,12 @@ Gebraucht werden **Google Chrome oder Microsoft Edge** und **Python 3**
 2. Doppelklicken. Warnt Windows: *Weitere Informationen → Trotzdem ausführen*.
 3. Fragen mit Enter bestätigen. Fertig – Symbol **MyNoteApp** auf dem Desktop.
 
-**Linux**
+**Ubuntu, Debian, Linux Mint**
+1. **[MyNoteApp-Linux.deb](https://github.com/dondaemon/mynoteapp-releases/releases/latest/download/MyNoteApp-Linux.deb)** herunterladen.
+2. Doppelklicken und *Installieren* wählen – oder im Terminal: `sudo apt install ./MyNoteApp-Linux.deb`
+3. Fertig – Eintrag **MyNoteApp** im Anwendungsmenü.
+
+**Anderes Linux**
 1. **[MyNoteApp-Installieren-Linux.sh](https://github.com/dondaemon/mynoteapp-releases/releases/latest/download/MyNoteApp-Installieren-Linux.sh)** herunterladen.
 2. Im Terminal im Download-Ordner: `sh MyNoteApp-Installieren-Linux.sh`
 3. Fertig – Eintrag **MyNoteApp** im Anwendungsmenü.
