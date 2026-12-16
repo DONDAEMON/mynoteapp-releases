@@ -6,23 +6,27 @@ auch ihre automatischen Updates.
 
 ## Installieren – eine Datei herunterladen und starten
 
+> **Zeigt ein Link „Not Found“?** Dann hat der Herausgeber noch keine Version veröffentlicht
+> (unter [Releases](https://github.com/dondaemon/mynoteapp-releases/releases) ist noch nichts zu sehen).
+> Die Links funktionieren automatisch, sobald die erste Version da ist.
+
 Gebraucht werden **Google Chrome oder Microsoft Edge** und **Python 3**
 (unter Windows bietet die Installation an, Python automatisch einzurichten). Ein GitHub-Konto ist nicht nötig.
 
 **Windows**
-1. **[MyNoteApp-Installieren-Windows.cmd](../../releases/latest/download/MyNoteApp-Installieren-Windows.cmd)** herunterladen
+1. **[MyNoteApp-Installieren-Windows.cmd](https://github.com/dondaemon/mynoteapp-releases/releases/latest/download/MyNoteApp-Installieren-Windows.cmd)** herunterladen
    (fragt der Browser nach, *Beibehalten* wählen).
 2. Doppelklicken. Warnt Windows: *Weitere Informationen → Trotzdem ausführen*.
 3. Fragen mit Enter bestätigen. Fertig – Symbol **MyNoteApp** auf dem Desktop.
 
 **Linux**
-1. **[MyNoteApp-Installieren-Linux.sh](../../releases/latest/download/MyNoteApp-Installieren-Linux.sh)** herunterladen.
+1. **[MyNoteApp-Installieren-Linux.sh](https://github.com/dondaemon/mynoteapp-releases/releases/latest/download/MyNoteApp-Installieren-Linux.sh)** herunterladen.
 2. Im Terminal im Download-Ordner: `sh MyNoteApp-Installieren-Linux.sh`
 3. Fertig – Eintrag **MyNoteApp** im Anwendungsmenü.
 
 Die Installationsdatei lädt die neueste Version, **prüft deren Signatur** und installiert ohne Admin-Rechte.
 Erneut ausgeführt, aktualisiert sie eine bestehende Installation.
-Alternativ: unter [Releases](../../releases/latest) die ZIP-Datei laden, entpacken, `install.cmd` bzw. `sh install.sh`.
+Alternativ: unter [Releases](https://github.com/dondaemon/mynoteapp-releases/releases/latest) die ZIP-Datei laden, entpacken, `install.cmd` bzw. `sh install.sh`.
 
 ## Einrichten
 
